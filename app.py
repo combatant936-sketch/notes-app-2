@@ -16,7 +16,7 @@ def home():
     with get_db() as conn, conn.cursor() as cur:
         cur.execute("SELECT body FROM notes ORDER BY id DESC")
         items = "".join(f"<li>{r[0]}</li>" for r in cur.fetchall())
-    return f"""<h1>Note Reloaded updated🐳</h1>
+    return f"""<h1>Note Reloaded updated 2🐳</h1>
         <form method="post" action="/add">
           <input name="body"><button>Add</button>
         </form><ul>{items}</ul>"""
