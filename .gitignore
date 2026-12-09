@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.git
+.env
+venv/
+k8s/db-secret.yaml
+k8s/web-secret.yaml
